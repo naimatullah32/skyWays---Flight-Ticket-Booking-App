@@ -1,0 +1,15 @@
+# ============ SECRETS ============
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+serviceAccountKey.json
+google-services.json
+GoogleService-Info.plist
+
+# ============ NODE ============
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.npm/
